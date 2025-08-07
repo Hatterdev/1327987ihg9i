@@ -1,0 +1,211 @@
+{
+  "authorizedWallets": [
+    {
+      "name": "Moacir Toledo da Costa",
+      "wallet": "0xe1C04075B3cB62DBE4a9c56427D2BBe24D65A374",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Adérito de Jesus Leitão",
+      "wallet": "0xF46F2581DAD0C8bdDcA25efa2cb74cC67fC66Fc4",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Tony Hewerton do Prado Leite",
+      "wallet": "0x33174417eB0e13f8184eB87D80117c8Ae66a3501",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Pedro da Costa",
+      "wallet": "0xFFb9735222144Dd41e0477Af34A3db1d7D3Fd2fB",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Fernando Cesar Monteiro",
+      "wallet": "0x1B8167D0cEfdCe7d3D3709B52F654F8261B1E39F",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Douglas Venancia Costa",
+      "wallet": "0xb815cB03ce235db533B8E4e3988950C3B68377D3",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Jefferson Cerqueira Ferreira",
+      "wallet": "0x48c5b9e11DC175E0E7684C1938C2b9E3605FB8BB",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Rennatartb7@gmail.com",
+      "wallet": "0x91b7d61B651fDc84e03fe079f093cB104685C249",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Ivo Jose Bertoli",
+      "wallet": "0xAf70c5537dA50Ff4A2aE5a32fA1e66a9014367d9",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Hugo Ricardo Hélder Laça",
+      "wallet": "0xC387017F270FFbcA146470a1BCF7b1c2AE79d966",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Gilmar Pereira dos Santos",
+      "wallet": "0x35774E971dB5519dd31f935a7362C71289885511",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Wagner Wanderson Vianna Antunes",
+      "wallet": "0xd2a64d0888568c12a84AAD9eAF4a02868d15F392",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Juliano de Souza",
+      "wallet": "0x42CA8158f390EdE0a502E122f8D3Dc5618C39948",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Salete Aparecida Biaco",
+      "wallet": "0xe0CDC45a61A76da90bF6880cb5823Cc1a274c83e",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Walace Alexandre Tavares",
+      "wallet": "0x957a919Ba16Eda884d233b6BC97Af842E0265a1C",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Francisco Euclides Barbosa Ribeiro",
+      "wallet": "0xab51be6f3bB258a01F9dc0BeA599C9B65b657b0d",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Onias Pereira de Amorim",
+      "wallet": "0xF13CDd3A52F6fdFd28D93A381e663d925D944c03",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Ricardo de Jesus Caldas Assis",
+      "wallet": "0x06477522F0Fb6E074F0D9d511f7004430e17065C",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Rodrigo Chaves Barreto",
+      "wallet": "0x8302C073142746B210b98e1AC55579820d1cCC7F",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Paulo César Martins da Silva",
+      "wallet": "0x8CfBE38418bcaE39d67ad82D6cED1981F305F5a2",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Jefferson Soares da Rosa",
+      "wallet": "0xa6aCD2C75BE19088b356Dd9F34d100EEBEe0cDbf",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Elizabete Setsuko Omuro",
+      "wallet": "0x9427eBb22F06fbe78f004ca45B5Aa3bbf6305183",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Hamilton do Amaral Oliveira Omuro",
+      "wallet": "0xe1eFb8E8C6046edF1c0d66a3c4594fc56dAdA8bf",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Márcio Rogério da Silva",
+      "wallet": "0xE253280E9eDc23CcdaBf2a26C4700c3022E8cB69",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Reginaldo Ferreira de Carvalho",
+      "wallet": "0x6B7DD61f6DCe5e5E7Eb3479c205888742C98Fb64",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Anderson Reis dos Santos",
+      "wallet": "0xe2FE7Cc6Fe659077EEef72E898b3D9F0d4142556",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Sandra Regina de Oliveira Campanate",
+      "wallet": "0xa9240B8Fb22c4a3FFAD400993B5667679C445340",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Carlos Frederico Pereira Rodrigues",
+      "wallet": "0x95A821Ae801aa41D2880EA4197B8c2553E054948",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Solrac Hayd Mota",
+      "wallet": "0x4f38801b66aBFD1CD100601d256f066f4A7c886c",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Eduardo da Silva Barbosa Júnior",
+      "wallet": "0xF0E0F8499ADFc55583E7011d0ba0ca06519cB5C6",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Mackem Silva de Castro",
+      "wallet": "0x43B836dCF684F373691e72243B405A94116A3415",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Luiz Henrique Pessôa de Menezes e Silva",
+      "wallet": "0x7a17cE2cAa7c880028882614FCbbA8156833ceeA",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "Julia Virgínia Santos da Cunha",
+      "wallet": "0x634d2e0c3497CB429b798D841d61a5Eb701B1A63",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "name": "ADM TESTE",
+      "wallet": "0x634d2e0c3497CB429b798D841d61a5Eb701B1A63",
+      "joinDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    }
+  ],
+  "lastUpdated": "2024-08-06T00:00:00.000Z",
+  "totalWallets": 35,
+  "maxWallets": 70
+}

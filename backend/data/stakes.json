@@ -1,0 +1,39 @@
+{
+  "stakes": [],
+  "plans": [
+    {
+      "id": "stake-rocket",
+      "name": "Stake Rocket",
+      "duration": "12 meses",
+      "durationMonths": 12,
+      "rewards": "6% APY",
+      "monthlyRate": 0.005,
+      "description": "Seu primeiro passo para decolar. Entrada rápida, retorno seguro.",
+      "minAmount": 200000,
+      "maxAmount": 500000
+    },
+    {
+      "id": "stake-vault",
+      "name": "Stake Vault",
+      "duration": "36 meses",
+      "durationMonths": 36,
+      "rewards": "9.6% APY",
+      "monthlyRate": 0.008,
+      "description": "Trave seus tokens com inteligência. Proteção + crescimento.",
+      "minAmount": 200000,
+      "maxAmount": 500000
+    },
+    {
+      "id": "stake-multiverse",
+      "name": "Stake Multiverse",
+      "duration": "60 meses",
+      "durationMonths": 60,
+      "rewards": "14.4% APY",
+      "monthlyRate": 0.012,
+      "description": "Para os visionários do longo prazo. Um universo de recompensas.",
+      "minAmount": 200000,
+      "maxAmount": 500000
+    }
+  ],
+  "lastUpdated": null
+}
